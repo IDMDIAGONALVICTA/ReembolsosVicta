@@ -1,1 +1,8 @@
-# ReembolsosVicta
+# Reembolsos Victa — Google Apps Script
+1. Entre em script.google.com com comercialvicta1@gmail.com e crie um projeto independente.
+2. Copie Code.gs para o arquivo de script. Crie três arquivos HTML chamados Index, Styles e App e cole os respectivos conteúdos. Em configurações, habilite a visualização do manifesto e copie appsscript.json.
+3. Selecione setup no editor, execute e autorize. A função cria a planilha e a pasta principal. Compartilhe a pasta e a planilha privadamente com Dimas, se desejado.
+4. Implantar > Nova implantação > Aplicativo da Web. Executar como: Eu. Quem tem acesso: Qualquer pessoa (se permitido pela conta). Copie o endereço /exec. O acesso aos dados exige código enviado por e-mail; não compartilhe a planilha publicamente.
+5. Teste com dados fictícios: login, envio, PDF, histórico, edição e atualização direta da planilha. O histórico consulta a planilha a cada 30 segundos quando aberto. Não altere os cabeçalhos nem exclua protocolos.
+6. GitHub: envie os arquivos deste diretório para um repositório privado. O GitHub não publica automaticamente no Apps Script; após alterações, copie os arquivos e edite a implantação criando nova versão. Opcionalmente configure clasp localmente.
+Limitações: código não homologado no Google; limites de MailApp, Drive e Apps Script aplicáveis; sessões em cache podem expirar antes de seis horas; não há auditoria completa, exportação Excel, recuperação de falhas ou garantia de idempotência. A planilha contém valores e dados pessoais; restrinja acesso. A logo está incorporada no HTML; cupons e PDFs ficam no Drive. Não use em produção antes de revisar segurança e testar.
